@@ -912,7 +912,7 @@ html[data-pointer="fine"] .projects-grid .project-card.is-tilting {
 
 .contact-links a:hover { border-color: var(--bg); }
 
-.site-footer { padding: 0 0 2.2rem; }
+.site-footer { padding: 0 0 5.4rem; }
 
 .footer-inner {
   display: flex;
@@ -1202,30 +1202,20 @@ body.timeline-mode:not(.timeline-leaving) .site-footer {
 
 .mascot {
   display: none;
-  width: 84px;
   pointer-events: none;
 }
 
 .mascot.is-live,
-.mascot.is-parked { display: block; }
-
-.mascot.is-live {
-  position: fixed;
-  left: 0;
-  top: 0;
-  z-index: 55;
-  opacity: 0;
-}
-
-.mascot.is-live.is-awake { opacity: 1; }
-
 .mascot.is-parked {
+  display: block;
   position: fixed;
-  right: max(0.8rem, env(safe-area-inset-right));
-  bottom: max(0.8rem, env(safe-area-inset-bottom));
+  right: max(0.85rem, env(safe-area-inset-right));
+  bottom: max(0.7rem, env(safe-area-inset-bottom));
   z-index: 30;
-  width: 72px;
+  width: 58px;
 }
+
+.mascot.is-live { width: 64px; }
 
 .mascot-bob { animation: mascot-bob 3.4s ease-in-out infinite; }
 
@@ -1233,7 +1223,7 @@ body.timeline-mode:not(.timeline-leaving) .site-footer {
 
 @keyframes mascot-bob {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
+  50% { transform: translateY(-5px); }
 }
 
 .mascot-mood { transition: transform 0.28s ease; }

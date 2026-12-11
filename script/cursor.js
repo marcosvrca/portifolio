@@ -16,7 +16,6 @@
   }
 
   const pointer = { x: 0, y: 0, seen: false };
-  const pos = { x: 0, y: 0 };
   let glad = false;
   let card = null;
   let cardRx = 0;
@@ -50,8 +49,20 @@
     const parked = enabled && !fineQuery.matches && !reduce;
     mascot.classList.toggle("is-live", live);
     mascot.classList.toggle("is-parked", parked);
-    if (!live) mascot.classList.remove("is-awake", "is-glad");
+    if (!live) {
+      mascot.classList.remove("is-glad");
+      if (pupils) pupils.style.transform = "";
+    }
     document.documentElement.dataset.pointer = fine() ? "fine" : "coarse";
+  }
+
+  function look() {
+    if (!pupils || !mascot.classList.contains("is-live") || !pointer.seen) return;
+    const rect = mascot.getBoundingClientRect();
+    const dx = pointer.x - (rect.left + rect.width / 2);
+    const dy = pointer.y - (rect.top + rect.height * 0.48);
+    const len = Math.hypot(dx, dy) || 1;
+    pupils.style.transform = "translate(" + ((dx / len) * 3.2).toFixed(2) + "px," + ((dy / len) * 3.2).toFixed(2) + "px)";
   }
 
   function clamp(n, min, max) {
@@ -76,26 +87,7 @@
   function step() {
     let again = false;
 
-    if (mascot.classList.contains("is-live") && pointer.seen) {
-      const size = mascot.offsetWidth || 84;
-      const tx = pointer.x - size * 0.15;
-      const ty = pointer.y + 14;
-      pos.x += (tx - pos.x) * 0.14;
-      pos.y += (ty - pos.y) * 0.14;
-      mascot.style.transform = "translate3d(" + pos.x.toFixed(2) + "px," + pos.y.toFixed(2) + "px,0)";
-      if (Math.hypot(tx - pos.x, ty - pos.y) > 0.4) again = true;
-
-      if (pupils) {
-        const cx = pos.x + size * 0.5;
-        const cy = pos.y + size * 0.48;
-        const dx = pointer.x - cx;
-        const dy = pointer.y - cy;
-        const len = Math.hypot(dx, dy) || 1;
-        const px = (dx / len) * 4.2;
-        const py = (dy / len) * 4.2;
-        pupils.style.transform = "translate(" + px.toFixed(2) + "px," + py.toFixed(2) + "px)";
-      }
-    }
+    look();
 
     if (magEl && fine()) {
       const rect = magEl.getBoundingClientRect();
@@ -132,13 +124,7 @@
     if (!fine()) return;
     pointer.x = event.clientX;
     pointer.y = event.clientY;
-    if (!pointer.seen) {
-      pointer.seen = true;
-      const size = mascot.offsetWidth || 84;
-      pos.x = pointer.x - size * 0.15;
-      pos.y = pointer.y + 14;
-      mascot.classList.add("is-awake");
-    }
+    pointer.seen = true;
 
     const target = event.target;
     const hot = target && target.closest ? target.closest("a, button, .filter") : null;
@@ -177,10 +163,7 @@
     try {
       localStorage.setItem("mascot", enabled ? "on" : "off");
     } catch (err) { /* modo privado */ }
-    if (!enabled) {
-      mascot.style.transform = "";
-      if (pupils) pupils.style.transform = "";
-    }
+    if (!enabled && pupils) pupils.style.transform = "";
     paintMascot();
     paintToggle();
   });
