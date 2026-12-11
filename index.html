@@ -3,49 +3,112 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio de Marcos Vinícius — desenvolvimento web, automação, análise de dados e o ERP mvGrafix." />
-  <meta name="theme-color" content="#070a12" />
-  <meta name="color-scheme" content="dark" />
   <title>Marcos Vinícius | Portfólio</title>
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" href="assets/img/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <meta name="description" content="Portfólio de Marcos Vinícius — desenvolvimento web, automação, análise de dados e o ERP mvGrafix." />
+  <meta name="author" content="Marcos Vinícius" />
+  <meta name="theme-color" content="#14171f" />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="canonical" href="https://marcosvrca.github.io/portifolio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Marcos Vinícius" />
+  <meta property="og:title" content="Marcos Vinícius | Portfólio" />
+  <meta property="og:description" content="Portfólio de Marcos Vinícius — desenvolvimento web, automação, análise de dados e o ERP mvGrafix." />
+  <meta property="og:url" content="https://marcosvrca.github.io/portifolio/" />
+  <meta property="og:image" content="https://marcosvrca.github.io/portifolio/assets/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Marcos Vinícius, desenvolvedor full stack em Palmas — TO" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marcos Vinícius | Portfólio" />
+  <meta name="twitter:description" content="Portfólio de Marcos Vinícius — desenvolvimento web, automação, análise de dados e o ERP mvGrafix." />
+  <meta name="twitter:image" content="https://marcosvrca.github.io/portifolio/assets/img/og.png" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+  <link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marcos Vinícius",
+    "jobTitle": "Desenvolvedor Full Stack",
+    "email": "marcosviniciusrdca2@gmail.com",
+    "url": "https://marcosvrca.github.io/portifolio/",
+    "homeLocation": { "@type": "Place", "name": "Palmas, TO, Brasil" },
+    "sameAs": [
+      "https://github.com/marcosvrca",
+      "https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/",
+      "https://instagram.com/marcos.vrca"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <canvas id="matrixRain" class="matrix-rain-canvas" aria-hidden="true"></canvas>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.22 8.5h4.56V24H.22zM8.34 8.5h4.37v2.12h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.48 3.04 5.48 7v8.76h-4.56v-7.77c0-1.85-.03-4.23-2.58-4.23-2.58 0-2.97 2.01-2.97 4.1V24H8.34z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm8.4 2.2a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3zM12 8.2A3.8 3.8 0 1 0 15.8 12 3.8 3.8 0 0 0 12 8.2zm0 1.6a2.2 2.2 0 1 1-2.2 2.2A2.2 2.2 0 0 1 12 9.8z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M2.5 5.5h19a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5h-19A1.5 1.5 0 0 1 1 17V7a1.5 1.5 0 0 1 1.5-1.5zm.3 2.1 8.5 5.4a1.2 1.2 0 0 0 1.4 0l8.5-5.4V7L12 12.6 2.8 7z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.5 9h-3.1a15.6 15.6 0 0 0-1.3-5 8.1 8.1 0 0 1 4.4 5zM12 4c.8 1.1 1.7 3 2.1 5H9.9C10.3 7 11.2 5.1 12 4zM8.9 6A15.6 15.6 0 0 0 7.6 11H4.5a8.1 8.1 0 0 1 4.4-5zM4.1 13h3.1a15.7 15.7 0 0 0 1.3 5 8.1 8.1 0 0 1-4.4-5zm5.8 0h4.2c-.4 2-1.3 4-2.1 5-.8-1-1.7-3-2.1-5zm5.4 5a15.6 15.6 0 0 0 1.3-5h3.1a8.1 8.1 0 0 1-4.4 5z"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><path fill="currentColor" d="M4 5.5A2.5 2.5 0 0 1 6.5 3h8A2.5 2.5 0 0 1 17 5.5V6h.5A2.5 2.5 0 0 1 20 8.5v10a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5v-13zM6.5 4.5a1 1 0 0 0-1 1v8.3l2.2-2.2a1.5 1.5 0 0 1 2.1 0l1.4 1.4 2.3-2.6a1.5 1.5 0 0 1 2.2 0L17 12.2V5.5a1 1 0 0 0-1-1h-9.5zM8 8.2A1.3 1.3 0 1 1 8 5.6a1.3 1.3 0 0 1 0 2.6z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V8a5 5 0 0 1 10 0v2h1.2A1.8 1.8 0 0 1 20 11.8v7.4a1.8 1.8 0 0 1-1.8 1.8H5.8A1.8 1.8 0 0 1 4 19.2v-7.4A1.8 1.8 0 0 1 5.8 10H7zm2 0h6V8a3 3 0 0 0-6 0v2z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="currentColor" d="M6.7 8.7a1 1 0 0 1 1.4 0L12 12.6l3.9-3.9a1 1 0 1 1 1.4 1.4l-4.6 4.6a1 1 0 0 1-1.4 0L6.7 10.1a1 1 0 0 1 0-1.4z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3.2 2.4 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.8 7 18.6l1.1-5.6L3.9 9.1l5.7-.7L12 3.2z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.8 5.2v5l4.2 2.5-.8 1.3-5-3V7.2h1.6z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zM11.2 1h1.6v3.2h-1.6zm0 18.8h1.6V23h-1.6zM1 11.2h3.2v1.6H1zm18.8 0H23v1.6h-3.2zM4.2 4.1l1.1-1.1 2.3 2.3-1.1 1.1zm12.2 12.2 1.1-1.1 2.3 2.3-1.1 1.1zM4.1 19.8l2.3-2.3 1.1 1.1-2.3 2.3zm12.2-12.2 2.3-2.3 1.1 1.1-2.3 2.3z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M14.5 2.2a9.2 9.2 0 1 0 7.3 14.6A8.2 8.2 0 0 1 14.5 2.2z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="currentColor" d="M6.2 5.2 12 11l5.8-5.8 1.2 1.2L13.2 12l5.8 5.8-1.2 1.2L12 13.2l-5.8 5.8-1.2-1.2L10.8 12 5 6.4z"/></symbol>
+  </svg>
+
   <a class="skip-link" href="#conteudo" data-i18n="header.skip">Pular para o conteúdo</a>
-  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
-  <div class="page-shell">
+
   <header class="site-header" id="site-header">
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
     <nav class="site-nav" aria-label="Principal">
       <a href="#inicio" class="brand">Marcos<span>.</span>dev</a>
-      <button type="button" id="langToggle" class="lang-switch" aria-label="Alternar idioma">EN</button>
-      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="site-menu">
-        <span class="sr-only" id="navToggleLabel" data-i18n="header.menuOpen">Abrir menu</span>
-        <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-      </button>
+      <div class="nav-tools">
+        <button type="button" id="themeToggle" class="icon-btn" aria-pressed="false">
+          <span class="sr-only" id="themeLabel">Usar tema claro</span>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button type="button" id="langToggle" class="lang-switch" aria-label="Mudar para inglês">EN</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="site-menu">
+          <span class="sr-only" id="navToggleLabel" data-i18n="header.menuOpen">Abrir menu</span>
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
       <div class="nav-panel" id="site-menu">
         <ul>
           <li><a href="#mvgrafix" data-i18n="nav.featured">Destaque</a></li>
           <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
-          <li><a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a></li>
           <li><a href="#curriculo" data-i18n="nav.about">Sobre</a></li>
+          <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
+          <li><a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a></li>
         </ul>
         <div class="nav-social" role="group" aria-label="Redes sociais">
           <a href="https://instagram.com/marcos.vrca" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <i class="fab fa-instagram" aria-hidden="true"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
           </a>
           <a href="https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <i class="fab fa-linkedin" aria-hidden="true"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
           </a>
           <a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <i class="fab fa-github" aria-hidden="true"></i>
+            <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
           </a>
         </div>
       </div>
@@ -53,620 +116,618 @@
   </header>
 
   <main id="conteudo">
-  <section class="site-hero" id="inicio" aria-labelledby="hero-title">
-    <div class="hero-layout">
-      <div class="hero-inner">
-        <span class="badge hero-in" style="--d: 0.05s" data-i18n="header.badge">DESENVOLVEDOR FULL STACK</span>
-        <h1 id="hero-title" class="hero-in" style="--d: 0.14s" data-i18n="header.title">Olá, eu sou <span>Marcos Vinícius</span></h1>
-        <p class="hero-role hero-in" style="--d: 0.2s" data-i18n="header.role">Desenvolvedor Full Stack</p>
-        <p class="subtitle hero-in" style="--d: 0.26s" data-i18n="header.subtitle">
-          Desenvolvedor Full Stack. Construo aplicações web de ponta a ponta, do front-end às APIs, e uso automação e dados quando o problema pede indicadores ou integração.
-        </p>
-        <div class="actions hero-in" style="--d: 0.38s">
-          <a href="#mvgrafix" class="btn btn-primary" data-i18n="header.btnFeatured">Ver destaque</a>
-          <a href="#projetos" class="btn btn-outline" data-i18n="header.btnProjects">Ver Projetos</a>
-          <a href="#curriculo" class="btn btn-outline" data-i18n="header.btnResume">Currículo</a>
-        </div>
-        <p class="hero-contact hero-in" style="--d: 0.48s">
-          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-          <a href="mailto:marcosviniciusrdca2@gmail.com">marcosviniciusrdca2@gmail.com</a>
-        </p>
-      </div>
-      <aside class="hero-panel hero-in" style="--d: 0.32s" aria-labelledby="hero-focus-label">
-        <p id="hero-focus-label" class="hero-panel-kicker" data-i18n="header.focusLabel">Atuação</p>
-        <ol class="hero-focus">
-          <li><span aria-hidden="true">01</span><span data-i18n="header.focus1">Front-end</span></li>
-          <li><span aria-hidden="true">02</span><span data-i18n="header.focus2">Back-end</span></li>
-          <li><span aria-hidden="true">03</span><span data-i18n="header.focus3">Dados e automação</span></li>
-        </ol>
-        <a class="hero-panel-feature" href="#mvgrafix">
-          <img src="assets/img/mvgrafix-logo.png" alt="" width="44" height="44" />
-          <span>
-            <strong>mvGrafix</strong>
-            <small data-i18n="header.focusFeatured">ERP em produção</small>
-          </span>
-          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-        </a>
-      </aside>
-    </div>
-  </section>
-
-  <section id="mvgrafix" class="page-section featured-section" aria-labelledby="mvgrafix-title">
-    <header class="section-head reveal">
-      <p class="section-index" aria-hidden="true"><span>01</span></p>
-      <p class="featured-kicker" data-i18n="featured.kicker">Projeto destaque · Código privado</p>
-    </header>
-    <article class="card featured-project show">
-      <div class="featured-balloon">
-      <div class="featured-layout">
-        <div class="featured-copy">
-          <div class="featured-brand">
-            <img class="featured-logo" src="assets/img/mvgrafix-logo.png" alt="" width="64" height="64" />
-            <div>
-              <h2 id="mvgrafix-title" data-i18n="featured.title">mvGrafix</h2>
-              <p class="featured-tagline" data-i18n="featured.tagline">Gestão completa</p>
-            </div>
-          </div>
-          <p class="featured-lead" data-i18n="featured.lead">
-            ERP em produção para gráficas e quem trabalha com produção: pedidos, pipeline, orçamentos, vendas com BI, financeiro e um módulo de IA que lê a operação em tempo real. Já está em uso por clientes.
+    <section class="site-hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <span class="crop" aria-hidden="true"></span>
+          <p class="hero-kicker hero-in" style="--d: 0.04s" data-i18n="header.badge">DESENVOLVEDOR FULL STACK</p>
+          <h1 id="hero-title" class="hero-in" style="--d: 0.1s" data-i18n="header.title">Olá, eu sou <span>Marcos Vinícius</span></h1>
+          <p class="hero-role hero-in" style="--d: 0.16s">
+            <span data-i18n="header.role">Desenvolvedor Full Stack</span>
+            <span class="hero-place" data-i18n="header.place">Palmas — TO</span>
           </p>
-          <div class="featured-more" id="mvgrafix-more">
-            <div class="featured-more-inner">
-              <ul class="featured-points">
-                <li data-i18n="featured.point1">Painel executivo com pedidos ativos, atrasos, urgências e caixa do mês</li>
-                <li data-i18n="featured.point2">Pipeline Kanban da produção (novo → impressão → corte → costura → pronto)</li>
-                <li data-i18n="featured.point3">mvGrafix IA cruza fila, prazos, orçamentos e recebimentos</li>
-                <li data-i18n="featured.point4">Vendas com BI, PDF de orçamento, e-mail de prazos e permissões por módulo</li>
-                <li data-i18n="featured.point5">Alertas por e-mail, integração com WhatsApp e backup via CI/CD com redundância</li>
-              </ul>
-              <div class="tags featured-tags">
-                <span class="tag">Next.js</span>
-                <span class="tag">React</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Prisma</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">Docker</span>
-                <span class="tag">Railway</span>
+          <p class="subtitle hero-in" style="--d: 0.22s" data-i18n="header.subtitle">
+            Desenvolvedor Full Stack. Construo aplicações web de ponta a ponta, do front-end às APIs, e uso automação e dados quando o problema pede indicadores ou integração.
+          </p>
+          <div class="actions hero-in" style="--d: 0.3s">
+            <a href="#mvgrafix" class="btn btn-primary" data-i18n="header.btnFeatured">Ver destaque</a>
+            <a href="#projetos" class="btn btn-outline" data-i18n="header.btnProjects">Ver Projetos</a>
+            <a href="#curriculo" class="btn btn-outline" data-i18n="header.btnResume">Currículo</a>
+          </div>
+          <p class="hero-contact hero-in" style="--d: 0.38s">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+            <a href="mailto:marcosviniciusrdca2@gmail.com">marcosviniciusrdca2@gmail.com</a>
+          </p>
+          <div class="hero-aside hero-in" style="--d: 0.44s">
+            <p id="hero-focus-label" class="hero-panel-kicker" data-i18n="header.focusLabel">Atuação</p>
+            <ul class="hero-focus">
+              <li data-i18n="header.focus1">Front-end</li>
+              <li data-i18n="header.focus2">Back-end</li>
+              <li data-i18n="header.focus3">Dados e automação</li>
+            </ul>
+          </div>
+        </div>
+        <a class="hero-shot hero-in" style="--d: 0.2s" href="#mvgrafix">
+          <span class="press">
+            <span class="press-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <img
+              src="assets/img/mvgrafix-pedidos.webp"
+              alt=""
+              width="1600"
+              height="806"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </span>
+          <span class="hero-shot-meta">
+            <img src="assets/img/mvgrafix-logo.webp" alt="" width="720" height="424" />
+            <span>
+              <strong>mvGrafix</strong>
+              <small data-i18n="header.focusFeatured">ERP em produção</small>
+            </span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section id="mvgrafix" class="page-section featured-section" aria-labelledby="mvgrafix-title">
+      <div class="wrap">
+        <p class="featured-kicker reveal" data-i18n="featured.kicker">Projeto destaque · Código privado</p>
+        <article class="card featured-project show is-expanded">
+          <div class="featured-layout">
+            <div class="featured-copy">
+              <div class="featured-brand">
+                <img class="featured-logo" src="assets/img/mvgrafix-logo.webp" alt="" width="720" height="424" />
+                <div>
+                  <h2 id="mvgrafix-title" data-i18n="featured.title">mvGrafix</h2>
+                  <p class="featured-tagline" data-i18n="featured.tagline">Gestão completa</p>
+                </div>
               </div>
-              <p class="featured-private">
-                <i class="fa-solid fa-lock" aria-hidden="true"></i>
-                <span data-i18n="featured.private">Repositório privado — sistema em operação com clientes. Prints com dados fictícios.</span>
+              <p class="featured-lead" data-i18n="featured.lead">
+                ERP em produção para gráficas e quem trabalha com produção: pedidos, pipeline, orçamentos, vendas com BI, financeiro e um módulo de IA que lê a operação em tempo real. Já está em uso por clientes.
               </p>
-            </div>
-          </div>
-        </div>
-        <div class="featured-shots">
-          <a class="featured-shot" href="assets/img/mvgrafix-pedidos.png" target="_blank" rel="noopener noreferrer">
-            <div class="featured-browser">
-              <div class="featured-browser-bar" aria-hidden="true">
-                <span></span><span></span><span></span>
-                <em>mvGrafix · Gestão de pedidos</em>
+              <div class="featured-more" id="mvgrafix-more">
+                <ul class="featured-points">
+                  <li data-i18n="featured.point1">Painel executivo com pedidos ativos, atrasos, urgências e caixa do mês</li>
+                  <li data-i18n="featured.point2">Pipeline Kanban da produção (novo → impressão → corte → costura → pronto)</li>
+                  <li data-i18n="featured.point3">mvGrafix IA cruza fila, prazos, orçamentos e recebimentos</li>
+                  <li data-i18n="featured.point4">Vendas com BI, PDF de orçamento, e-mail de prazos e permissões por módulo</li>
+                  <li data-i18n="featured.point5">Alertas por e-mail, integração com WhatsApp e backup via CI/CD com redundância</li>
+                </ul>
+                <div class="tags featured-tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">React</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Prisma</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Docker</span>
+                  <span class="tag">Railway</span>
+                </div>
+                <p class="featured-private">
+                  <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+                  <span data-i18n="featured.private">Repositório privado — sistema em operação com clientes. Prints com dados fictícios.</span>
+                </p>
               </div>
-              <img
-                src="assets/img/mvgrafix-pedidos.png"
-                alt="Inventário de pedidos do mvGrafix"
-                width="1280"
-                height="640"
-                loading="eager"
-                decoding="async"
-              />
             </div>
+            <div class="featured-shots">
+              <figure class="press-shot">
+                <a class="featured-shot" href="assets/img/mvgrafix-pedidos.webp">
+                  <span class="press">
+                    <span class="press-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    <img
+                      src="assets/img/mvgrafix-pedidos.webp"
+                      alt="Inventário de pedidos do mvGrafix"
+                      width="1600"
+                      height="806"
+                      loading="eager"
+                      decoding="async"
+                    />
+                  </span>
+                </a>
+                <figcaption>mvGrafix · Gestão de pedidos</figcaption>
+              </figure>
+              <figure class="press-shot">
+                <a class="featured-shot" href="assets/img/mvgrafix-pipeline.webp">
+                  <span class="press">
+                    <span class="press-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    <img
+                      src="assets/img/mvgrafix-pipeline.webp"
+                      alt="Pipeline Kanban de produção do mvGrafix"
+                      width="1600"
+                      height="798"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                </a>
+                <figcaption>mvGrafix · Pipeline de produção</figcaption>
+              </figure>
+            </div>
+          </div>
+          <ul class="featured-modules">
+            <li>
+              <strong data-i18n="featured.mod1.title">Visão geral</strong>
+              <span data-i18n="featured.mod1.desc">KPIs de produção e financeiro no mesmo painel.</span>
+            </li>
+            <li>
+              <strong data-i18n="featured.mod2.title">mvGrafix IA</strong>
+              <span data-i18n="featured.mod2.desc">Leitura da operação: ritmo, funil e o que pede atenção hoje.</span>
+            </li>
+            <li>
+              <strong data-i18n="featured.mod3.title">Pedidos</strong>
+              <span data-i18n="featured.mod3.desc">Inventário, pipeline, finalizados e novo pedido.</span>
+            </li>
+            <li>
+              <strong data-i18n="featured.mod4.title">Vendas &amp; BI</strong>
+              <span data-i18n="featured.mod4.desc">Ticket médio, ciclo de recebimento e ranking de clientes.</span>
+            </li>
+            <li>
+              <strong data-i18n="featured.mod5.title">Orçamentos</strong>
+              <span data-i18n="featured.mod5.desc">Conversão em pedido e PDF pronto para o cliente.</span>
+            </li>
+            <li>
+              <strong data-i18n="featured.mod6.title">Financeiro</strong>
+              <span data-i18n="featured.mod6.desc">Caixa, recebíveis e notas fiscais com acesso por perfil.</span>
+            </li>
+          </ul>
+          <div class="featured-footer">
+            <button
+              type="button"
+              class="featured-toggle"
+              id="mvgrafix-toggle"
+              aria-expanded="true"
+              aria-controls="mvgrafix-more"
+            >
+              <span class="featured-toggle-more" data-i18n="featured.more">Ver mais</span>
+              <span class="featured-toggle-less" data-i18n="featured.less">Ver menos</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="page-section">
+      <div class="wrap">
+        <div class="projects-intro">
+          <div id="projects-web-head">
+            <h2 class="section-title" data-i18n="projects.web.title">Projetos de <span>Desenvolvimento Web</span></h2>
+            <p class="section-lead" data-i18n="projects.web.lead">Entregas em front-end e sistemas web, com repositórios públicos atualizados direto do GitHub na mesma grade.</p>
+          </div>
+          <div id="projects-data-head">
+            <h2 class="section-title" id="projetos-dados" data-i18n="projects.bi.title">Projetos de <span>Dados &amp; BI</span></h2>
+            <p class="section-lead" data-i18n="projects.bi.lead">Visualização, indicadores e automações orientadas a dados.</p>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-labelledby="filters-label">
+          <p id="filters-label" class="sr-only" data-i18n="filters.label">Filtrar projetos por categoria</p>
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true" data-i18n="filters.all">Todos</button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false" data-i18n="filters.web">Web</button>
+          <button type="button" class="filter" data-filter="systems" aria-pressed="false" data-i18n="filters.systems">Sistemas</button>
+          <button type="button" class="filter" data-filter="data" aria-pressed="false" data-i18n="filters.data">Dados &amp; BI</button>
+        </div>
+        <div class="grid projects-grid" id="web-projects-grid">
+          <article class="card project-card" data-category="web">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/barbearia.webp" alt="Preview: Landing Page Barbearia" width="1362" height="635" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.barber.title">Landing Page Barbearia</h3>
+              <p data-i18n="projects.barber.desc">Landing page moderna e responsiva, focada em conversão e identidade visual premium.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Netlify</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://barbeariadojorge.netlify.app/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a>
+              <a href="https://github.com/marcosvrca/landingpage-barbearia" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/recantodafe.webp" alt="Preview: Recanto da Fé" width="1347" height="604" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.recanto.title">Landing Page Recanto da Fé</h3>
+              <p data-i18n="projects.recanto.desc">Site institucional com foco em apresentação de serviços e presença digital.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">UI/UX</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://recantodafe.netlify.app/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a>
+              <a href="https://github.com/marcosvrca/landingpage-recantodafe" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="web">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/arquitetogustavo.webp" alt="Preview: Gustavo Henrique Arquitetura" width="1346" height="601" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.gustavo.title">Site Gustavo Arquiteto</h3>
+              <p data-i18n="projects.gustavo.desc">Landing institucional com layout refinado para escritório de arquitetura e portfólio visual.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsivo</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://gustavohenrique-arquiteto.netlify.app/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a>
+              <a href="https://github.com/marcosvrca/gustavo_arquiteto" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/ecommerce.webp" alt="Preview: E-commerce" width="593" height="326" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.ecommerce.title">Sistema de E-commerce</h3>
+              <p data-i18n="projects.ecommerce.desc">Projeto de carrinho de compras com regras de negócio, validações e backend estruturado.</p>
+              <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">Thymeleaf</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://infomix.up.railway.app/produtos" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a>
+              <a href="https://github.com/marcosvrca/carrinho_compras" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/taquaraltofutsal.webp" alt="Preview: Taquaralto" width="490" height="306" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.taquaralto.title">Projeto Taquaralto</h3>
+              <p data-i18n="projects.taquaralto.desc">Sistema SaaS para rastreamento de sono, fitness e gestão esportiva.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://taquaraltofutsal.up.railway.app/login" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a>
+              <a href="https://github.com/marcosvrca/proejto-taquaralto" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/sistema-comercial-recantodafe.webp" alt="Preview: Sistema de Gestão Comercial" width="1600" height="765" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.gestao.title">Sistema de Gestão Comercial</h3>
+              <p data-i18n="projects.gestao.desc">Gestão completa de vendas, estoque, caixa e contas a pagar/receber para loja comercial.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/sistemadegestao-vendas-financeiro" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/agenda.webp" alt="Preview: Agenda — Agendamentos" width="1600" height="763" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.agenda.title">Agenda — Agendamentos</h3>
+              <p data-i18n="projects.agenda.desc">Sistema de compromissos pessoais e em grupo, com permissões, arquivos e lembretes via WhatsApp.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">NestJS</span><span class="tag">Prisma</span><span class="tag">Docker</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/agenda" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/sistema-de-chamados.webp" alt="Preview: Sistema de Chamados" width="1600" height="772" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.chamados.title">Sistema de Chamados</h3>
+              <p data-i18n="projects.chamados.desc">Abertura de chamados via WhatsApp com painel web para agentes, protocolos e acompanhamento.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Prisma</span><span class="tag">Docker</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/sistema_de_chamados" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/pagina-pagamentos.webp" alt="Preview: Página de Pagamentos" width="1600" height="783" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.pagamentos.title">Página de Pagamentos</h3>
+              <p data-i18n="projects.pagamentos.desc">Interface para cobranças com PIX, boletos, QR Code e exportação de comprovantes em PDF.</p>
+              <div class="tags"><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Bootstrap</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/pagina_pagamentos" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="systems">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/sistema-financeiro-paroquia.webp" alt="Preview: Paróquia Santo Antônio" width="1600" height="766" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.paroquia.title">Paróquia Santo Antônio</h3>
+              <p data-i18n="projects.paroquia.desc">Sistema web institucional com backend FastAPI, templates e deploy preparado para Railway.</p>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Jinja2</span><span class="tag">Railway</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/paroquia-santoantonio" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="data">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/python-dashboard.webp" alt="Preview: Dashboard em Python" width="1536" height="1024" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.pythonDash.title">Dashboard em Python</h3>
+              <p data-i18n="projects.pythonDash.desc">Análise de indicadores com visualização interativa usando Python.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Dashboard</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://pythondashboard-recantodafe.onrender.com/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a>
+              <a href="https://github.com/marcosvrca/pythondashboard-recantodafe" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="data">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/futsal-performance.webp" alt="Preview: Futsal Performance" width="1536" height="1024" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.futsalPerf.title">Futsal Performance</h3>
+              <p data-i18n="projects.futsalPerf.desc">Scripts e análises em Python voltados a desempenho e dados de futsal.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">Dados</span><span class="tag">Esporte</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/futsal-performance" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="data">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/sicon-automation.webp" alt="Preview: Automação Sicon — Estoque" width="1536" height="1024" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.sicon.title">Automação Sicon — Estoque</h3>
+              <p data-i18n="projects.sicon.desc">Automação em Python para fluxos de estoque integrados a sistemas corporativos.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">Automação</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="https://github.com/marcosvrca/sicon-automation-estoque" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="data">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/dash.webp" alt="Preview: Power BI Dashboard" width="1361" height="757" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.pbi.title">Power BI Dashboard</h3>
+              <p data-i18n="projects.pbi.desc">Dashboard estratégico com KPIs e análise visual (prints disponíveis).</p>
+              <div class="tags"><span class="tag">Power BI</span><span class="tag">KPIs</span><span class="tag">BI</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="assets/img/dash.webp" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver imagens" title="Imagens"><svg class="icon" aria-hidden="true"><use href="#i-images"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="data">
+            <div class="card-media">
+              <img class="card-media-img" src="assets/img/powerbi-dashboard-2.webp" alt="Preview: Novo Dashboard Power BI" width="1536" height="1024" loading="lazy" decoding="async" />
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="projects.pbi2.title">Novo Dashboard Power BI</h3>
+              <p data-i18n="projects.pbi2.desc">Análise avançada de indicadores estratégicos.</p>
+              <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Viz</span><span class="tag">BI</span></div>
+            </div>
+            <div class="card-icon-row">
+              <a href="assets/img/powerbi-dashboard-2.webp" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver imagens" title="Imagens"><svg class="icon" aria-hidden="true"><use href="#i-images"></use></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos-github" class="page-section timeline-portal" aria-label="Linha do tempo GitHub">
+      <div class="wrap">
+        <div class="timeline-portal-inner reveal">
+          <h2 class="timeline-portal-label" data-i18n="repos.portalHint">Linha do tempo no GitHub</h2>
+          <button type="button" id="timeline-portal-enter" class="btn btn-outline timeline-portal-btn" data-i18n="repos.portalEnter">
+            Entrar na linha do tempo
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="curriculo" class="page-section about-section">
+      <div class="wrap">
+        <header class="about-intro reveal">
+          <h2 class="section-title about-title" data-i18n="about.title">Sobre <span>Mim</span></h2>
+          <p class="section-lead about-lead" data-i18n="about.lead">Desenvolvimento full stack aplicado a problemas reais, com dados e inteligência de negócio quando a decisão precisa de indicadores.</p>
+        </header>
+
+        <div class="grid about-grid">
+          <article class="card about-card about-card--profile">
+            <h3 data-i18n="about.profile.title">👨‍💻 Perfil Profissional</h3>
+            <p data-i18n="about.profile.text">
+              Sou <strong>Desenvolvedor Full Stack</strong>. Crio aplicações web, APIs e integrações, e complemento com automações e leitura de dados quando o negócio precisa. Busco soluções eficientes, escaláveis e orientadas a resultado.
+            </p>
+          </article>
+
+          <article class="card about-card">
+            <h3 data-i18n="about.dev.title">🚀 Desenvolvimento</h3>
+            <ul>
+              <li data-i18n="about.dev.item1">Aplicações web e sistemas internos</li>
+              <li data-i18n="about.dev.item2">APIs e integrações entre sistemas</li>
+              <li data-i18n="about.dev.item3">Automações com Python e Power Automate</li>
+              <li data-i18n="about.dev.item4">Landing pages e interfaces responsivas</li>
+            </ul>
+          </article>
+
+          <article class="card about-card">
+            <h3 data-i18n="about.data.title">📊 Dados</h3>
+            <p data-i18n="about.data.text">
+              Utilizo dados como base para apoiar soluções de software,
+              otimizar processos e gerar indicadores confiáveis.
+            </p>
+            <ul>
+              <li data-i18n="about.data.item1">Manipulação e análise com Python (Pandas)</li>
+              <li data-i18n="about.data.item2">Consultas SQL (MySQL, PostgreSQL)</li>
+              <li data-i18n="about.data.item3">Integração de dados entre sistemas</li>
+            </ul>
+          </article>
+
+          <article class="card about-card">
+            <h3 data-i18n="about.bi.title">📈 Business Intelligence</h3>
+            <p data-i18n="about.bi.text">
+              Desenvolvimento de dashboards e indicadores que transformam
+              dados técnicos em informações claras para tomada de decisão.
+            </p>
+            <ul>
+              <li data-i18n="about.bi.item1">Dashboards em Power BI e Python</li>
+              <li data-i18n="about.bi.item2">Definição de KPIs</li>
+              <li data-i18n="about.bi.item3">Apoio à gestão e estratégia</li>
+            </ul>
+          </article>
+
+          <article class="card about-card about-card--edu">
+            <h3 data-i18n="about.education.title">🎓 Formação</h3>
+            <p data-i18n="about.education.text">
+              <strong>Técnico em Informática Integrado ao Ensino Médio</strong> – IFTO (Concluído 2019)<br>
+              <strong>Sistemas para Internet</strong> – Graduação – IFTO (Concluído 2025)<br>
+              <strong>Engenharia de Software</strong> – Pós-Graduação (Cursando)<br>
+              Inglês e Espanhol – Intermediário
+            </p>
+          </article>
+
+          <article class="card about-card about-card--stack">
+            <h3 data-i18n="about.stack.title">🛠️ Stack Principal</h3>
+            <div class="stack-groups">
+              <section class="stack-group" aria-labelledby="stack-back">
+                <h4 id="stack-back" data-i18n="about.stack.back">Back-end</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/openjdk.svg')" aria-hidden="true"></span>Java</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/springboot.svg')" aria-hidden="true"></span>Spring Boot</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/spring.svg')" aria-hidden="true"></span>Spring</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/hibernate.svg')" aria-hidden="true"></span>JPA/Hibernate</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/apachemaven.svg')" aria-hidden="true"></span>Maven</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/gradle.svg')" aria-hidden="true"></span>Gradle</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/nodedotjs.svg')" aria-hidden="true"></span>Node.js</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/nestjs.svg')" aria-hidden="true"></span>NestJS</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/python.svg')" aria-hidden="true"></span>Python</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/php.svg')" aria-hidden="true"></span>PHP</span>
+                </div>
+              </section>
+              <section class="stack-group" aria-labelledby="stack-front">
+                <h4 id="stack-front" data-i18n="about.stack.front">Front-end</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/html5.svg')" aria-hidden="true"></span>HTML</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/css3.svg')" aria-hidden="true"></span>CSS</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/tailwindcss.svg')" aria-hidden="true"></span>Tailwind CSS</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/bootstrap.svg')" aria-hidden="true"></span>Bootstrap</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/javascript.svg')" aria-hidden="true"></span>JavaScript</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/typescript.svg')" aria-hidden="true"></span>TypeScript</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/angular.svg')" aria-hidden="true"></span>Angular</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/react.svg')" aria-hidden="true"></span>React</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/nextdotjs.svg')" aria-hidden="true"></span>Next.js</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/android.svg')" aria-hidden="true"></span>Android</span>
+                </div>
+              </section>
+              <section class="stack-group" aria-labelledby="stack-devops">
+                <h4 id="stack-devops" data-i18n="about.stack.devops">DevOps e containers</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/docker.svg')" aria-hidden="true"></span>Docker</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/harbor.svg')" aria-hidden="true"></span>Harbor</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/redhatopenshift.svg')" aria-hidden="true"></span>OpenShift</span>
+                </div>
+              </section>
+              <section class="stack-group" aria-labelledby="stack-vcs">
+                <h4 id="stack-vcs" data-i18n="about.stack.vcs">Versionamento</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/git.svg')" aria-hidden="true"></span>Git</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/gitlab.svg')" aria-hidden="true"></span>GitLab</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/github.svg')" aria-hidden="true"></span>GitHub</span>
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/gitea.svg')" aria-hidden="true"></span>Gitea</span>
+                </div>
+              </section>
+              <section class="stack-group" aria-labelledby="stack-data">
+                <h4 id="stack-data" data-i18n="about.stack.data">Dados</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip stack-chip--main"><span class="stack-ico" style="--ico:url('../icons/python.svg')" aria-hidden="true"></span>Python</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/pandas.svg')" aria-hidden="true"></span>Pandas</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/sql.svg')" aria-hidden="true"></span>SQL</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/mysql.svg')" aria-hidden="true"></span>MySQL</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/postgresql.svg')" aria-hidden="true"></span>PostgreSQL</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/databricks.svg')" aria-hidden="true"></span>Databricks</span>
+                </div>
+              </section>
+              <section class="stack-group" aria-labelledby="stack-bi">
+                <h4 id="stack-bi" data-i18n="about.stack.bi">BI</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/powerbi.svg')" aria-hidden="true"></span>Power BI</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/python.svg')" aria-hidden="true"></span><span data-i18n="about.stack.pyDash">Dashboards em Python</span></span>
+                </div>
+              </section>
+              <section class="stack-group" aria-labelledby="stack-auto">
+                <h4 id="stack-auto" data-i18n="about.stack.auto">Automação</h4>
+                <div class="stack-chips">
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/powerautomate.svg')" aria-hidden="true"></span>Power Automate</span>
+                  <span class="stack-chip"><span class="stack-ico" style="--ico:url('../icons/n8n.svg')" aria-hidden="true"></span>n8n</span>
+                </div>
+              </section>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="page-section contact-section">
+      <div class="wrap contact-inner reveal">
+        <div>
+          <h2 class="section-title" data-i18n="nav.contact">Contato</h2>
+          <p class="section-lead" data-i18n="about.footer">
+            Busco oportunidades como desenvolvedor full stack, onde possa criar aplicações, integrar sistemas e usar dados para gerar valor real ao negócio.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary contact-mail" href="mailto:marcosviniciusrdca2@gmail.com">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+            marcosviniciusrdca2@gmail.com
           </a>
-          <a class="featured-shot" href="assets/img/mvgrafix-pipeline.png" target="_blank" rel="noopener noreferrer">
-            <div class="featured-browser">
-              <div class="featured-browser-bar" aria-hidden="true">
-                <span></span><span></span><span></span>
-                <em>mvGrafix · Pipeline de produção</em>
-              </div>
-              <img
-                src="assets/img/mvgrafix-pipeline.png"
-                alt="Pipeline Kanban de produção do mvGrafix"
-                width="1280"
-                height="640"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-          </a>
+          <div class="contact-links">
+            <a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+              LinkedIn
+            </a>
+            <a href="https://instagram.com/marcos.vrca" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+              Instagram
+            </a>
+          </div>
         </div>
       </div>
-      <div class="featured-modules-wrap">
-      <ul class="featured-modules">
-        <li>
-          <i class="fa-solid fa-gauge-high" aria-hidden="true"></i>
-          <strong data-i18n="featured.mod1.title">Visão geral</strong>
-          <span data-i18n="featured.mod1.desc">KPIs de produção e financeiro no mesmo painel.</span>
-        </li>
-        <li>
-          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
-          <strong data-i18n="featured.mod2.title">mvGrafix IA</strong>
-          <span data-i18n="featured.mod2.desc">Leitura da operação: ritmo, funil e o que pede atenção hoje.</span>
-        </li>
-        <li>
-          <i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i>
-          <strong data-i18n="featured.mod3.title">Pedidos</strong>
-          <span data-i18n="featured.mod3.desc">Inventário, pipeline, finalizados e novo pedido.</span>
-        </li>
-        <li>
-          <i class="fa-solid fa-chart-column" aria-hidden="true"></i>
-          <strong data-i18n="featured.mod4.title">Vendas &amp; BI</strong>
-          <span data-i18n="featured.mod4.desc">Ticket médio, ciclo de recebimento e ranking de clientes.</span>
-        </li>
-        <li>
-          <i class="fa-solid fa-file-invoice" aria-hidden="true"></i>
-          <strong data-i18n="featured.mod5.title">Orçamentos</strong>
-          <span data-i18n="featured.mod5.desc">Conversão em pedido e PDF pronto para o cliente.</span>
-        </li>
-        <li>
-          <i class="fa-solid fa-wallet" aria-hidden="true"></i>
-          <strong data-i18n="featured.mod6.title">Financeiro</strong>
-          <span data-i18n="featured.mod6.desc">Caixa, recebíveis e notas fiscais com acesso por perfil.</span>
-        </li>
-      </ul>
-      </div>
-      </div>
-      <div class="featured-footer">
-        <button
-          type="button"
-          class="featured-toggle"
-          id="mvgrafix-toggle"
-          aria-expanded="false"
-          aria-controls="mvgrafix-more"
-        >
-          <span class="featured-toggle-more" data-i18n="featured.more">Ver mais</span>
-          <span class="featured-toggle-less" data-i18n="featured.less">Ver menos</span>
-          <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-        </button>
-      </div>
-    </article>
-  </section>
-
-  <section id="projetos" class="page-section">
-    <header class="section-head reveal">
-      <p class="section-index" aria-hidden="true"><span>02</span></p>
-      <h2 class="section-title" data-i18n="projects.web.title">Projetos de <span>Desenvolvimento Web</span></h2>
-      <p class="section-lead" data-i18n="projects.web.lead">Seleção de entregas em front-end, sistemas web e experiências publicadas.</p>
-    </header>
-    <div class="grid projects-grid" id="web-projects-grid">
-      <article class="card project-card" data-media-tone="0">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/barbearia.png" alt="Preview: Landing Page Barbearia" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.barber.title">Landing Page Barbearia</h3>
-          <p data-i18n="projects.barber.desc">Landing page moderna e responsiva, focada em conversão e identidade visual premium.</p>
-          <div class="tags">
-            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Netlify</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://barbeariadojorge.netlify.app/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
-          <a href="https://github.com/marcosvrca/landingpage-barbearia" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="1">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/recantodafe.png" alt="Preview: Recanto da Fé" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.recanto.title">Landing Page Recanto da Fé</h3>
-          <p data-i18n="projects.recanto.desc">Site institucional com foco em apresentação de serviços e presença digital.</p>
-          <div class="tags">
-            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">UI/UX</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://recantodafe.netlify.app/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
-          <a href="https://github.com/marcosvrca/landingpage-recantodafe" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="2">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/arquitetogustavo.png" alt="Preview: Gustavo Henrique Arquitetura" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.gustavo.title">Site Gustavo Arquiteto</h3>
-          <p data-i18n="projects.gustavo.desc">Landing institucional com layout refinado para escritório de arquitetura e portfólio visual.</p>
-          <div class="tags">
-            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsivo</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://gustavohenrique-arquiteto.netlify.app/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
-          <a href="https://github.com/marcosvrca/gustavo_arquiteto" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="3">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/ecommerce.png" alt="Preview: E-commerce" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.ecommerce.title">Sistema de E-commerce</h3>
-          <p data-i18n="projects.ecommerce.desc">Projeto de carrinho de compras com regras de negócio, validações e backend estruturado.</p>
-          <div class="tags">
-            <span class="tag">Java</span><span class="tag">Spring</span><span class="tag">Thymeleaf</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://infomix.up.railway.app/produtos" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
-          <a href="https://github.com/marcosvrca/carrinho_compras" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="4">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/taquaraltofutsal.png" alt="Preview: Taquaralto" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.taquaralto.title">Projeto Taquaralto</h3>
-          <p data-i18n="projects.taquaralto.desc">Sistema SaaS para rastreamento de sono, fitness e gestão esportiva.</p>
-          <div class="tags">
-            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://taquaraltofutsal.up.railway.app/login" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
-          <a href="https://github.com/marcosvrca/proejto-taquaralto" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="0">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/sistema-comercial-recantodafe.png" alt="Preview: Sistema de Gestão Comercial" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.gestao.title">Sistema de Gestão Comercial</h3>
-          <p data-i18n="projects.gestao.desc">Gestão completa de vendas, estoque, caixa e contas a pagar/receber para loja comercial.</p>
-          <div class="tags">
-            <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/sistemadegestao-vendas-financeiro" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="1">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/agenda.png" alt="Preview: Agenda — Agendamentos" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.agenda.title">Agenda — Agendamentos</h3>
-          <p data-i18n="projects.agenda.desc">Sistema de compromissos pessoais e em grupo, com permissões, arquivos e lembretes via WhatsApp.</p>
-          <div class="tags">
-            <span class="tag">React</span><span class="tag">NestJS</span><span class="tag">Prisma</span><span class="tag">Docker</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/agenda" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="2">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/sistema-de-chamados.png" alt="Preview: Sistema de Chamados" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.chamados.title">Sistema de Chamados</h3>
-          <p data-i18n="projects.chamados.desc">Abertura de chamados via WhatsApp com painel web para agentes, protocolos e acompanhamento.</p>
-          <div class="tags">
-            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Prisma</span><span class="tag">Docker</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/sistema_de_chamados" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="3">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/pagina-pagamentos.png" alt="Preview: Página de Pagamentos" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.pagamentos.title">Página de Pagamentos</h3>
-          <p data-i18n="projects.pagamentos.desc">Interface para cobranças com PIX, boletos, QR Code e exportação de comprovantes em PDF.</p>
-          <div class="tags">
-            <span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Bootstrap</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/pagina_pagamentos" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="4">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/sistema-financeiro-paroquia.png" alt="Preview: Paróquia Santo Antônio" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.paroquia.title">Paróquia Santo Antônio</h3>
-          <p data-i18n="projects.paroquia.desc">Sistema web institucional com backend FastAPI, templates e deploy preparado para Railway.</p>
-          <div class="tags">
-            <span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Jinja2</span><span class="tag">Railway</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/paroquia-santoantonio" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="page-section" id="projetos-dados">
-    <header class="section-head reveal">
-      <p class="section-index" aria-hidden="true"><span>03</span></p>
-      <h2 class="section-title" data-i18n="projects.bi.title">Projetos de <span>Dados & BI</span></h2>
-      <p class="section-lead" data-i18n="projects.bi.lead">Visualização, indicadores e automações orientadas a dados.</p>
-    </header>
-    <div class="grid projects-grid">
-      <article class="card project-card" data-media-tone="1">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/python-dashboard.png" alt="Preview: Dashboard em Python" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.pythonDash.title">Dashboard em Python</h3>
-          <p data-i18n="projects.pythonDash.desc">Análise de indicadores com visualização interativa usando Python.</p>
-          <div class="tags">
-            <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Dashboard</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://pythondashboard-recantodafe.onrender.com/" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
-          <a href="https://github.com/marcosvrca/pythondashboard-recantodafe" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="2">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/futsal-performance.png" alt="Preview: Futsal Performance" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.futsalPerf.title">Futsal Performance</h3>
-          <p data-i18n="projects.futsalPerf.desc">Scripts e análises em Python voltados a desempenho e dados de futsal.</p>
-          <div class="tags">
-            <span class="tag">Python</span><span class="tag">Dados</span><span class="tag">Esporte</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/futsal-performance" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="3">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/sicon-automation.png" alt="Preview: Automação Sicon — Estoque" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.sicon.title">Automação Sicon — Estoque</h3>
-          <p data-i18n="projects.sicon.desc">Automação em Python para fluxos de estoque integrados a sistemas corporativos.</p>
-          <div class="tags">
-            <span class="tag">Python</span><span class="tag">Automação</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="https://github.com/marcosvrca/sicon-automation-estoque" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Repositório GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="4">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/dash.png" alt="Preview: Power BI Dashboard" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.pbi.title">Power BI Dashboard</h3>
-          <p data-i18n="projects.pbi.desc">Dashboard estratégico com KPIs e análise visual (prints disponíveis).</p>
-          <div class="tags">
-            <span class="tag">Power BI</span><span class="tag">KPIs</span><span class="tag">BI</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="assets/img/dash.png" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver imagens" title="Imagens"><i class="fa-regular fa-images" aria-hidden="true"></i></a>
-        </div>
-      </article>
-
-      <article class="card project-card" data-media-tone="0">
-        <div class="card-media">
-          <img class="card-media-img" src="assets/img/powerbi-dashboard-2.png" alt="Preview: Novo Dashboard Power BI" width="800" height="450" loading="lazy" decoding="async" />
-        </div>
-        <div class="card-body">
-          <h3 data-i18n="projects.pbi2.title">Novo Dashboard Power BI</h3>
-          <p data-i18n="projects.pbi2.desc">Análise avançada de indicadores estratégicos.</p>
-          <div class="tags">
-            <span class="tag">Power BI</span><span class="tag">Data Viz</span><span class="tag">BI</span>
-          </div>
-        </div>
-        <div class="card-icon-row">
-          <a href="assets/img/powerbi-dashboard-2.png" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Ver imagens" title="Imagens"><i class="fa-regular fa-images" aria-hidden="true"></i></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section
-    id="projetos-github"
-    class="page-section timeline-portal"
-    aria-label="Linha do tempo GitHub"
-  >
-    <div class="timeline-portal-inner reveal">
-      <p class="section-index" aria-hidden="true"><span>04</span></p>
-      <p class="timeline-portal-label" data-i18n="repos.portalHint">Linha do tempo no GitHub</p>
-      <button type="button" id="timeline-portal-enter" class="btn btn-outline timeline-portal-btn" data-i18n="repos.portalEnter">
-        Entrar na linha do tempo
-      </button>
-    </div>
-  </section>
-
-  <section id="curriculo" class="page-section about-section">
-    <header class="about-intro section-head reveal">
-      <p class="section-index" aria-hidden="true"><span>05</span></p>
-      <h2 class="section-title about-title" data-i18n="about.title">Sobre <span>Mim</span></h2>
-      <p class="section-lead about-lead" data-i18n="about.lead">Desenvolvimento full stack aplicado a problemas reais, com dados e inteligência de negócio quando a decisão precisa de indicadores.</p>
-    </header>
-
-    <div class="grid about-grid">
-      <article class="card about-card about-card--hero">
-        <h3 data-i18n="about.profile.title">👨‍💻 Perfil Profissional</h3>
-        <p data-i18n="about.profile.text">
-          Sou <strong>Desenvolvedor Full Stack</strong>. Crio aplicações web, APIs e integrações, e complemento com automações e leitura de dados quando o negócio precisa. Busco soluções eficientes, escaláveis e orientadas a resultado.
-        </p>
-      </article>
-
-      <article class="card about-card">
-        <h3 data-i18n="about.dev.title">🚀 Desenvolvimento</h3>
-        <ul>
-          <li data-i18n="about.dev.item1">Aplicações web e sistemas internos</li>
-          <li data-i18n="about.dev.item2">APIs e integrações entre sistemas</li>
-          <li data-i18n="about.dev.item3">Automações com Python e Power Automate</li>
-          <li data-i18n="about.dev.item4">Landing pages e interfaces responsivas</li>
-        </ul>
-      </article>
-
-      <article class="card about-card">
-        <h3 data-i18n="about.data.title">📊 Dados</h3>
-        <p data-i18n="about.data.text">
-          Utilizo dados como base para apoiar soluções de software,
-          otimizar processos e gerar indicadores confiáveis.
-        </p>
-        <ul>
-          <li data-i18n="about.data.item1">Manipulação e análise com Python (Pandas)</li>
-          <li data-i18n="about.data.item2">Consultas SQL (MySQL, PostgreSQL)</li>
-          <li data-i18n="about.data.item3">Integração de dados entre sistemas</li>
-        </ul>
-      </article>
-
-      <article class="card about-card">
-        <h3 data-i18n="about.bi.title">📈 Business Intelligence</h3>
-        <p data-i18n="about.bi.text">
-          Desenvolvimento de dashboards e indicadores que transformam
-          dados técnicos em informações claras para tomada de decisão.
-        </p>
-        <ul>
-          <li data-i18n="about.bi.item1">Dashboards em Power BI e Python</li>
-          <li data-i18n="about.bi.item2">Definição de KPIs</li>
-          <li data-i18n="about.bi.item3">Apoio à gestão e estratégia</li>
-        </ul>
-      </article>
-
-      <article class="card about-card about-card--stack">
-        <h3 data-i18n="about.stack.title">🛠️ Stack Principal</h3>
-        <div class="stack-groups">
-          <section class="stack-group" aria-labelledby="stack-back">
-            <h4 id="stack-back" data-i18n="about.stack.back">Back-end</h4>
-            <div class="stack-chips">
-              <span class="stack-chip stack-chip--main" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/openjdk.svg')" aria-hidden="true"></span>Java</span>
-              <span class="stack-chip stack-chip--main" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/springboot.svg')" aria-hidden="true"></span>Spring Boot</span>
-              <span class="stack-chip stack-chip--main" style="--i:2"><span class="stack-ico" style="--ico:url('../icons/spring.svg')" aria-hidden="true"></span>Spring</span>
-              <span class="stack-chip stack-chip--main" style="--i:3"><span class="stack-ico" style="--ico:url('../icons/hibernate.svg')" aria-hidden="true"></span>JPA/Hibernate</span>
-              <span class="stack-chip stack-chip--main" style="--i:4"><span class="stack-ico" style="--ico:url('../icons/apachemaven.svg')" aria-hidden="true"></span>Maven</span>
-              <span class="stack-chip stack-chip--main" style="--i:5"><span class="stack-ico" style="--ico:url('../icons/gradle.svg')" aria-hidden="true"></span>Gradle</span>
-              <span class="stack-chip stack-chip--main" style="--i:6"><span class="stack-ico" style="--ico:url('../icons/nodedotjs.svg')" aria-hidden="true"></span>Node.js</span>
-              <span class="stack-chip stack-chip--main" style="--i:7"><span class="stack-ico" style="--ico:url('../icons/nestjs.svg')" aria-hidden="true"></span>NestJS</span>
-              <span class="stack-chip stack-chip--main" style="--i:8"><span class="stack-ico" style="--ico:url('../icons/python.svg')" aria-hidden="true"></span>Python</span>
-              <span class="stack-chip" style="--i:9"><span class="stack-ico" style="--ico:url('../icons/php.svg')" aria-hidden="true"></span>PHP</span>
-            </div>
-          </section>
-          <section class="stack-group" aria-labelledby="stack-front">
-            <h4 id="stack-front" data-i18n="about.stack.front">Front-end</h4>
-            <div class="stack-chips">
-              <span class="stack-chip stack-chip--main" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/html5.svg')" aria-hidden="true"></span>HTML</span>
-              <span class="stack-chip stack-chip--main" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/css3.svg')" aria-hidden="true"></span>CSS</span>
-              <span class="stack-chip stack-chip--main" style="--i:2"><span class="stack-ico" style="--ico:url('../icons/tailwindcss.svg')" aria-hidden="true"></span>Tailwind CSS</span>
-              <span class="stack-chip stack-chip--main" style="--i:3"><span class="stack-ico" style="--ico:url('../icons/bootstrap.svg')" aria-hidden="true"></span>Bootstrap</span>
-              <span class="stack-chip stack-chip--main" style="--i:4"><span class="stack-ico" style="--ico:url('../icons/javascript.svg')" aria-hidden="true"></span>JavaScript</span>
-              <span class="stack-chip stack-chip--main" style="--i:5"><span class="stack-ico" style="--ico:url('../icons/typescript.svg')" aria-hidden="true"></span>TypeScript</span>
-              <span class="stack-chip stack-chip--main" style="--i:6"><span class="stack-ico" style="--ico:url('../icons/angular.svg')" aria-hidden="true"></span>Angular</span>
-              <span class="stack-chip stack-chip--main" style="--i:7"><span class="stack-ico" style="--ico:url('../icons/react.svg')" aria-hidden="true"></span>React</span>
-              <span class="stack-chip stack-chip--main" style="--i:8"><span class="stack-ico" style="--ico:url('../icons/nextdotjs.svg')" aria-hidden="true"></span>Next.js</span>
-              <span class="stack-chip" style="--i:9"><span class="stack-ico" style="--ico:url('../icons/android.svg')" aria-hidden="true"></span>Android</span>
-            </div>
-          </section>
-          <section class="stack-group" aria-labelledby="stack-devops">
-            <h4 id="stack-devops" data-i18n="about.stack.devops">DevOps e containers</h4>
-            <div class="stack-chips">
-              <span class="stack-chip stack-chip--main" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/docker.svg')" aria-hidden="true"></span>Docker</span>
-              <span class="stack-chip stack-chip--main" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/harbor.svg')" aria-hidden="true"></span>Harbor</span>
-              <span class="stack-chip" style="--i:2"><span class="stack-ico" style="--ico:url('../icons/redhatopenshift.svg')" aria-hidden="true"></span>OpenShift</span>
-            </div>
-          </section>
-          <section class="stack-group" aria-labelledby="stack-vcs">
-            <h4 id="stack-vcs" data-i18n="about.stack.vcs">Versionamento</h4>
-            <div class="stack-chips">
-              <span class="stack-chip stack-chip--main" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/git.svg')" aria-hidden="true"></span>Git</span>
-              <span class="stack-chip stack-chip--main" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/gitlab.svg')" aria-hidden="true"></span>GitLab</span>
-              <span class="stack-chip stack-chip--main" style="--i:2"><span class="stack-ico" style="--ico:url('../icons/github.svg')" aria-hidden="true"></span>GitHub</span>
-              <span class="stack-chip stack-chip--main" style="--i:3"><span class="stack-ico" style="--ico:url('../icons/gitea.svg')" aria-hidden="true"></span>Gitea</span>
-            </div>
-          </section>
-          <section class="stack-group" aria-labelledby="stack-data">
-            <h4 id="stack-data" data-i18n="about.stack.data">Dados</h4>
-            <div class="stack-chips">
-              <span class="stack-chip stack-chip--main" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/python.svg')" aria-hidden="true"></span>Python</span>
-              <span class="stack-chip" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/pandas.svg')" aria-hidden="true"></span>Pandas</span>
-              <span class="stack-chip" style="--i:2"><span class="stack-ico" style="--ico:url('../icons/sql.svg')" aria-hidden="true"></span>SQL</span>
-              <span class="stack-chip" style="--i:3"><span class="stack-ico" style="--ico:url('../icons/mysql.svg')" aria-hidden="true"></span>MySQL</span>
-              <span class="stack-chip" style="--i:4"><span class="stack-ico" style="--ico:url('../icons/postgresql.svg')" aria-hidden="true"></span>PostgreSQL</span>
-              <span class="stack-chip" style="--i:5"><span class="stack-ico" style="--ico:url('../icons/databricks.svg')" aria-hidden="true"></span>Databricks</span>
-            </div>
-          </section>
-          <section class="stack-group" aria-labelledby="stack-bi">
-            <h4 id="stack-bi" data-i18n="about.stack.bi">BI</h4>
-            <div class="stack-chips">
-              <span class="stack-chip" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/powerbi.svg')" aria-hidden="true"></span>Power BI</span>
-              <span class="stack-chip" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/python.svg')" aria-hidden="true"></span><span data-i18n="about.stack.pyDash">Dashboards em Python</span></span>
-            </div>
-          </section>
-          <section class="stack-group" aria-labelledby="stack-auto">
-            <h4 id="stack-auto" data-i18n="about.stack.auto">Automação</h4>
-            <div class="stack-chips">
-              <span class="stack-chip" style="--i:0"><span class="stack-ico" style="--ico:url('../icons/powerautomate.svg')" aria-hidden="true"></span>Power Automate</span>
-              <span class="stack-chip" style="--i:1"><span class="stack-ico" style="--ico:url('../icons/n8n.svg')" aria-hidden="true"></span>n8n</span>
-            </div>
-          </section>
-        </div>
-      </article>
-
-      <article class="card about-card about-card--hero">
-        <h3 data-i18n="about.education.title">🎓 Formação</h3>
-        <p data-i18n="about.education.text">
-          <strong>Técnico em Informática Integrado ao Ensino Médio</strong> – IFTO (Concluído 2019)<br>
-          <strong>Sistemas para Internet</strong> – Graduação – IFTO (Concluído 2025)<br>
-          <strong>Engenharia de Software</strong> – Pós-Graduação (Cursando)<br>
-          Inglês e Espanhol – Intermediário
-        </p>
-      </article>
-    </div>
-
-    <p class="section-outro about-outro" data-i18n="about.footer">
-      Busco oportunidades como desenvolvedor full stack, onde possa criar aplicações, integrar sistemas e usar dados para gerar valor real ao negócio.
-    </p>
-  </section>
-
+    </section>
   </main>
 
   <footer class="site-footer">
-    <a href="#inicio" class="brand">Marcos<span>.</span>dev</a>
-    <p data-i18n="footer.text">© 2026 Marcos Vinícius • Todos os direitos reservados</p>
-    <div class="footer-social" aria-label="Redes sociais">
-      <a href="https://instagram.com/marcos.vrca" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-        <i class="fab fa-instagram" aria-hidden="true"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-        <i class="fab fa-linkedin" aria-hidden="true"></i>
-      </a>
-      <a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <i class="fab fa-github" aria-hidden="true"></i>
-      </a>
+    <div class="wrap footer-inner">
+      <a href="#inicio" class="brand">Marcos<span>.</span>dev</a>
+      <p data-i18n="footer.text">© 2026 Marcos Vinícius • Todos os direitos reservados</p>
+      <div class="footer-social" aria-label="Redes sociais">
+        <a href="https://instagram.com/marcos.vrca" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+        </a>
+        <a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+        </a>
+      </div>
     </div>
   </footer>
-  </div>
-
-  <div class="page-hud" aria-hidden="true">
-    <span class="page-hud-label" id="hudLabel">01 · Início</span>
-    <span class="page-hud-track"><i id="hudFill"></i></span>
-  </div>
 
   <div
     id="timeline-experience"
@@ -676,29 +737,15 @@
     aria-modal="true"
     aria-labelledby="timeline-intro-title"
   >
-    <div class="timeline-burst" aria-hidden="true">
-      <span class="timeline-burst-wave"></span>
-      <span class="timeline-burst-wave"></span>
-      <span class="timeline-burst-wave"></span>
-    </div>
-
-    <button
-      type="button"
-      id="timeline-exit"
-      class="timeline-exit-btn"
-      data-i18n="repos.exit"
-    >
+    <div class="timeline-burst" aria-hidden="true"></div>
+    <button type="button" id="timeline-exit" class="timeline-exit-btn" data-i18n="repos.exit">
       Sair da linha do tempo
     </button>
-
     <div class="timeline-experience-scroll" id="timeline-experience-scroll">
       <header class="timeline-intro">
         <p class="timeline-intro-eyebrow" data-i18n="repos.introEyebrow">GitHub</p>
-        <h2 id="timeline-intro-title" data-i18n="repos.intro">
-          Acompanhe minha linha do tempo no GitHub
-        </h2>
+        <h2 id="timeline-intro-title" data-i18n="repos.intro">Acompanhe minha linha do tempo no GitHub</h2>
       </header>
-
       <div class="timeline-experience-body">
         <p id="github-web-loading" class="github-web-loading" data-i18n="repos.loading" aria-live="polite">Carregando repositórios…</p>
         <div class="github-timeline" id="github-timeline" aria-label="Repositórios GitHub"></div>
@@ -710,7 +757,16 @@
     </div>
   </div>
 
-  <script src="script/matrix-rain.js"></script>
+  <dialog id="gallery" class="gallery-dialog" aria-labelledby="gallery-img">
+    <form method="dialog">
+      <button class="gallery-close" type="submit">
+        <span class="sr-only" data-i18n="featured.close">Fechar</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </form>
+    <img id="gallery-img" alt="" hidden />
+  </dialog>
+
   <script src="script/translate.js"></script>
   <script src="script/script.js"></script>
 </body>

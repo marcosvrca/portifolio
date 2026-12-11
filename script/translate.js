@@ -6,7 +6,8 @@ const i18n = {
       featured: "Destaque",
       projects: "Projetos",
       github: "GitHub",
-      about: "Sobre"
+      about: "Sobre",
+      contact: "Contato"
     },
 
     header: {
@@ -26,6 +27,7 @@ const i18n = {
       focus2: "Back-end",
       focus3: "Dados e automação",
       focusFeatured: "ERP em produção",
+      place: "Palmas — TO",
       langLabel: "Mudar para inglês"
     },
 
@@ -47,7 +49,16 @@ const i18n = {
       mod3: { title: "Pedidos", desc: "Inventário, pipeline, finalizados e novo pedido." },
       mod4: { title: "Vendas &amp; BI", desc: "Ticket médio, ciclo de recebimento e ranking de clientes." },
       mod5: { title: "Orçamentos", desc: "Conversão em pedido e PDF pronto para o cliente." },
-      mod6: { title: "Financeiro", desc: "Caixa, recebíveis e notas fiscais com acesso por perfil." }
+      mod6: { title: "Financeiro", desc: "Caixa, recebíveis e notas fiscais com acesso por perfil." },
+      close: "Fechar"
+    },
+
+    filters: {
+      label: "Filtrar projetos por categoria",
+      all: "Todos",
+      web: "Web",
+      systems: "Sistemas",
+      data: "Dados & BI"
     },
 
     projects: {
@@ -204,7 +215,8 @@ const i18n = {
       featured: "Featured",
       projects: "Projects",
       github: "GitHub",
-      about: "About"
+      about: "About",
+      contact: "Contact"
     },
 
     header: {
@@ -224,6 +236,7 @@ const i18n = {
       focus2: "Back-end",
       focus3: "Data and automation",
       focusFeatured: "ERP in production",
+      place: "Palmas, Brazil",
       langLabel: "Mudar para português"
     },
 
@@ -245,7 +258,16 @@ const i18n = {
       mod3: { title: "Orders", desc: "Inventory, pipeline, completed jobs and new order form." },
       mod4: { title: "Sales &amp; BI", desc: "Average ticket, collection cycle and top customers." },
       mod5: { title: "Quotes", desc: "Convert to order and export a client-ready PDF." },
-      mod6: { title: "Finance", desc: "Cash, receivables and invoices with role-based access." }
+      mod6: { title: "Finance", desc: "Cash, receivables and invoices with role-based access." },
+      close: "Close"
+    },
+
+    filters: {
+      label: "Filter projects by category",
+      all: "All",
+      web: "Web",
+      systems: "Systems",
+      data: "Data & BI"
     },
 
     projects: {
@@ -414,9 +436,10 @@ function applyTranslations() {
   document.documentElement.lang = currentLang === "pt" ? "pt-BR" : "en";
   const langBtn = document.getElementById("langToggle");
   if (langBtn) {
-    langBtn.innerText = currentLang === "pt" ? "EN" : "PT";
+    const next = currentLang === "pt" ? "EN" : "PT";
+    langBtn.innerText = next;
     const label = i18n[currentLang]?.header?.langLabel;
-    if (label) langBtn.setAttribute("aria-label", label);
+    if (label) langBtn.setAttribute("aria-label", `${next}. ${label}`);
   }
 
   document.dispatchEvent(new CustomEvent("langChanged", { detail: { lang: currentLang } }));
