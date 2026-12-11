@@ -326,6 +326,14 @@ body.nav-open { overflow: hidden; }
   pointer-events: none;
 }
 
+html[data-pointer="fine"] .site-hero::after {
+  animation: none;
+  right: auto;
+  left: var(--spot-x, 72%);
+  top: var(--spot-y, 12%);
+  transform: translate(-50%, -50%);
+}
+
 @keyframes glow {
   from { transform: translate3d(0, 0, 0); }
   to { transform: translate3d(-6%, 8%, 0); }
@@ -698,6 +706,12 @@ body.nav-open { overflow: hidden; }
   gap: 0.9rem;
 }
 
+html[data-pointer="fine"] .projects-grid { perspective: 1100px; }
+
+html[data-pointer="fine"] .projects-grid .project-card.is-tilting {
+  transition: border-color 0.35s ease, transform 0.08s linear;
+}
+
 .projects-grid .project-card[hidden],
 .projects-intro > [hidden] { display: none; }
 
@@ -873,10 +887,12 @@ body.nav-open { overflow: hidden; }
 .contact-actions { display: grid; gap: 0.8rem; align-content: end; }
 
 .contact-mail {
+  width: 100%;
+  justify-content: center;
   background: var(--accent-btn);
   color: var(--accent-ink);
-  overflow-wrap: anywhere;
-  text-align: left;
+  text-align: center;
+  font-size: clamp(0.82rem, 3.5vw, 1rem);
 }
 
 .contact-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
@@ -1181,6 +1197,120 @@ body.timeline-mode:not(.timeline-leaving) .site-footer {
   .about-card--profile { grid-row: span 2; grid-column: auto; }
   .about-card--stack { grid-column: 1 / -1; }
 }
+
+#mascotToggle[aria-pressed="false"] { opacity: 0.45; }
+
+.mascot {
+  display: none;
+  width: 84px;
+  pointer-events: none;
+}
+
+.mascot.is-live,
+.mascot.is-parked { display: block; }
+
+.mascot.is-live {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 55;
+  opacity: 0;
+}
+
+.mascot.is-live.is-awake { opacity: 1; }
+
+.mascot.is-parked {
+  position: fixed;
+  right: max(0.8rem, env(safe-area-inset-right));
+  bottom: max(0.8rem, env(safe-area-inset-bottom));
+  z-index: 30;
+  width: 72px;
+}
+
+.mascot-bob { animation: mascot-bob 3.4s ease-in-out infinite; }
+
+.mascot.is-parked .mascot-bob { animation: none; }
+
+@keyframes mascot-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+.mascot-mood { transition: transform 0.28s ease; }
+.mascot.is-glad .mascot-mood { transform: scale(1.14); }
+
+.mascot-svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.mascot-body {
+  fill: #c81e56;
+  transition: fill 0.28s ease;
+}
+
+.mascot.is-glad .mascot-body { fill: #1493b0; }
+
+.mascot-shine {
+  fill: #ffd6e4;
+  opacity: 0.7;
+  transition: fill 0.28s ease;
+}
+
+.mascot.is-glad .mascot-shine { fill: #d9fbff; }
+
+.mascot-ground { fill: rgba(12, 16, 24, 0.22); }
+
+.dot-c { fill: #1493b0; }
+.dot-y { fill: #e7a23a; }
+.dot-m { fill: #e23b6f; }
+
+.eye-white { fill: #fffaf7; }
+.pupil { fill: #1a1408; }
+.pupil-glint { fill: #fff; }
+
+.mascot-lid {
+  fill: #c81e56;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scaleY(0);
+  animation: mascot-blink 5.4s ease-in-out infinite;
+  transition: fill 0.28s ease;
+}
+
+.eye:nth-child(2) .mascot-lid { animation-delay: 0.08s; }
+
+.mascot.is-glad .mascot-lid { fill: #1493b0; }
+
+.mascot.is-glad .eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scaleY(0.82);
+}
+
+@keyframes mascot-blink {
+  0%, 88%, 100% { transform: scaleY(0); }
+  93%, 96% { transform: scaleY(1); }
+}
+
+.cheek {
+  fill: #e7a23a;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+
+.mascot.is-glad .cheek { opacity: 0.9; }
+
+.mascot-mouth,
+.mascot-smile {
+  fill: none;
+  stroke: #1a1408;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+}
+
+.mascot-smile { opacity: 0; transition: opacity 0.2s ease; }
+.mascot.is-glad .mascot-mouth { opacity: 0; }
+.mascot.is-glad .mascot-smile { opacity: 1; }
+
+body.timeline-mode .mascot { visibility: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

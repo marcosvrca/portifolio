@@ -81,6 +81,14 @@
     <nav class="site-nav" aria-label="Principal">
       <a href="#inicio" class="brand">Marcos<span>.</span>dev</a>
       <div class="nav-tools">
+        <button type="button" id="mascotToggle" class="icon-btn" aria-pressed="true">
+          <span class="sr-only" id="mascotLabel">Esconder mascote</span>
+          <svg class="icon mascot-toggle-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="8" fill="currentColor"/>
+            <circle cx="9.2" cy="11" r="1.15" fill="var(--bg)"/>
+            <circle cx="14.8" cy="11" r="1.15" fill="var(--bg)"/>
+          </svg>
+        </button>
         <button type="button" id="themeToggle" class="icon-btn" aria-pressed="false">
           <span class="sr-only" id="themeLabel">Usar tema claro</span>
           <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
@@ -767,7 +775,41 @@
     <img id="gallery-img" alt="" hidden />
   </dialog>
 
+  <div id="mascot" class="mascot" aria-hidden="true">
+    <div class="mascot-bob">
+      <div class="mascot-mood">
+        <svg class="mascot-svg" viewBox="0 0 120 120" focusable="false">
+          <ellipse class="mascot-ground" cx="60" cy="110" rx="24" ry="5"/>
+          <path class="mascot-body" d="M60 16c22-2 42 12 46 36 4 22-8 44-30 50-24 6-48-6-54-28C16 48 34 18 60 16z"/>
+          <ellipse class="mascot-shine" cx="44" cy="38" rx="14" ry="8"/>
+          <circle class="dot dot-c" cx="96" cy="42" r="5"/>
+          <circle class="dot dot-y" cx="104" cy="56" r="4"/>
+          <circle class="dot dot-m" cx="94" cy="68" r="3.4"/>
+          <g id="mascot-pupils">
+            <g class="eye">
+              <ellipse class="eye-white" cx="46" cy="60" rx="11" ry="12.5"/>
+              <circle class="pupil" cx="48.5" cy="62" r="5"/>
+              <circle class="pupil-glint" cx="50.2" cy="60.2" r="1.5"/>
+              <ellipse class="mascot-lid" cx="46" cy="60" rx="12" ry="13.2"/>
+            </g>
+            <g class="eye">
+              <ellipse class="eye-white" cx="76" cy="60" rx="11" ry="12.5"/>
+              <circle class="pupil" cx="78.5" cy="62" r="5"/>
+              <circle class="pupil-glint" cx="80.2" cy="60.2" r="1.5"/>
+              <ellipse class="mascot-lid" cx="76" cy="60" rx="12" ry="13.2"/>
+            </g>
+          </g>
+          <ellipse class="cheek" cx="28" cy="74" rx="6" ry="3.4"/>
+          <ellipse class="cheek" cx="94" cy="74" rx="6" ry="3.4"/>
+          <path class="mascot-mouth" d="M50 80q10 8 20 0"/>
+          <path class="mascot-smile" d="M46 76q14 18 28 0"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
   <script src="script/translate.js"></script>
   <script src="script/script.js"></script>
+  <script src="script/cursor.js"></script>
 </body>
 </html>
