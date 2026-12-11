@@ -12,25 +12,29 @@
   ]);
   const MAX_REPOS = 40;
 
+  function icon(id) {
+    return `<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-${id}"></use></svg>`;
+  }
+
   /** Preview local por slug do repositório (assets/img) */
   const REPO_PREVIEW = {
-    "landingpage-barbearia": "assets/img/barbearia.png",
-    "landingpage-recantodafe": "assets/img/recantodafe.png",
-    gustavo_arquiteto: "assets/img/arquitetogustavo.png",
-    carrinho_compras: "assets/img/ecommerce.png",
-    "proejto-taquaralto": "assets/img/taquaraltofutsal.png",
-    "sistemadegestao-vendas-financeiro": "assets/img/sistema-comercial-recantodafe.png",
-    agenda: "assets/img/agenda.png",
-    sistema_de_chamados: "assets/img/sistema-de-chamados.png",
-    pagina_pagamentos: "assets/img/pagina-pagamentos.png",
-    "paroquia-santoantonio": "assets/img/sistema-financeiro-paroquia.png",
-    sistema_financeiro: "assets/img/sistema-financeiro-paroquia.png",
-    "brendo-baterias": "assets/img/brendo-baterias.png",
-    convite_formatura: "assets/img/convite-formatura.png",
-    portifolio: "assets/img/portifolio.png",
-    us: "assets/img/us.png",
-    dash_wadamy: "assets/img/dash.png",
-    "pythondashboard-recantodafe": "assets/img/dash.png",
+    "landingpage-barbearia": "assets/img/barbearia.webp",
+    "landingpage-recantodafe": "assets/img/recantodafe.webp",
+    gustavo_arquiteto: "assets/img/arquitetogustavo.webp",
+    carrinho_compras: "assets/img/ecommerce.webp",
+    "proejto-taquaralto": "assets/img/taquaraltofutsal.webp",
+    "sistemadegestao-vendas-financeiro": "assets/img/sistema-comercial-recantodafe.webp",
+    agenda: "assets/img/agenda.webp",
+    sistema_de_chamados: "assets/img/sistema-de-chamados.webp",
+    pagina_pagamentos: "assets/img/pagina-pagamentos.webp",
+    "paroquia-santoantonio": "assets/img/sistema-financeiro-paroquia.webp",
+    sistema_financeiro: "assets/img/sistema-financeiro-paroquia.webp",
+    "brendo-baterias": "assets/img/brendo-baterias.webp",
+    convite_formatura: "assets/img/convite-formatura.webp",
+    portifolio: "assets/img/portifolio.webp",
+    us: "assets/img/us.webp",
+    dash_wadamy: "assets/img/dash.webp",
+    "pythondashboard-recantodafe": "assets/img/dash.webp",
   };
 
   const revealObserver = new IntersectionObserver(
@@ -127,12 +131,12 @@
     const parts = [];
     if (home) {
       parts.push(
-        `<a href="${attrHref(home)}" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Site" title="Site"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>`
+        `<a href="${attrHref(home)}" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="Site" title="Site">${icon("globe")}</a>`
       );
     }
     if (repoUrl) {
       parts.push(
-        `<a href="${attrHref(repoUrl)}" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>`
+        `<a href="${attrHref(repoUrl)}" class="card-icon-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">${icon("github")}</a>`
       );
     }
     return `<div class="card-icon-row">${parts.join("")}</div>`;
@@ -186,9 +190,9 @@
         const ghTag = `<span class="tag">GitHub</span>`;
         const stars =
           repo.stargazers_count > 0
-            ? `<span><i class="fa-regular fa-star" aria-hidden="true"></i> ${repo.stargazers_count}</span>`
+            ? `<span>${icon("star")} ${repo.stargazers_count}</span>`
             : "";
-        const updated = `<span class="repo-updated"><i class="fa-regular fa-clock" aria-hidden="true"></i> ${formatDate(repo.pushed_at || repo.updated_at)}</span>`;
+        const updated = `<span class="repo-updated">${icon("clock")} ${formatDate(repo.pushed_at || repo.updated_at)}</span>`;
 
         card.dataset.updated = repo.pushed_at || repo.updated_at || "";
         card.innerHTML = `
@@ -234,8 +238,7 @@
     document.querySelectorAll(".gh-repo-card[data-updated]").forEach((card) => {
       const el = card.querySelector(".repo-updated");
       if (el && card.dataset.updated) {
-        const icon = '<i class="fa-regular fa-clock" aria-hidden="true"></i> ';
-        el.innerHTML = icon + formatDate(card.dataset.updated);
+        el.innerHTML = icon("clock") + " " + formatDate(card.dataset.updated);
       }
     });
     document.querySelectorAll(".timeline-date[datetime]").forEach((el) => {
@@ -305,13 +308,7 @@
     }
 
     function scheduleEndExit() {
-      if (endHoldTimer || !active || leaving || !endArmed) return;
-      endHoldTimer = setTimeout(() => {
-        endHoldTimer = null;
-        if (active && !leaving) {
-          exitTimeline();
-        }
-      }, END_HOLD_MS);
+      /* Saída fica com o botão ou a tecla Escape. */
     }
 
     function enterTimeline({ fromButton = false } = {}) {
@@ -405,20 +402,7 @@
           if (entry.isIntersecting) {
             portal.classList.add("is-armed");
             // Só abre automaticamente ao descer a página
-            if (
-              !active &&
-              !leaving &&
-              !locked &&
-              scrollingDown &&
-              !pendingAutoEnter
-            ) {
-              pendingAutoEnter = setTimeout(() => {
-                pendingAutoEnter = null;
-                if (!active && !leaving && !locked && scrollingDown) {
-                  enterTimeline();
-                }
-              }, ENTER_MS);
-            }
+            /* A linha do tempo abre só pelo botão, para não interromper a leitura. */
           } else {
             portal.classList.remove("is-armed");
             clearPendingAutoEnter();
@@ -506,11 +490,11 @@
 
     const checkpoints = [
       { id: "inicio", pt: "Início", en: "Home" },
-      { id: "mvgrafix", pt: "01 · Destaque", en: "01 · Highlight" },
-      { id: "projetos", pt: "02 · Projetos", en: "02 · Projects" },
-      { id: "projetos-dados", pt: "03 · Dados", en: "03 · Data" },
-      { id: "projetos-github", pt: "04 · GitHub", en: "04 · GitHub" },
-      { id: "curriculo", pt: "05 · Sobre", en: "05 · About" },
+      { id: "mvgrafix", pt: "Destaque", en: "Highlight" },
+      { id: "projetos", pt: "Projetos", en: "Projects" },
+      { id: "projetos-github", pt: "GitHub", en: "GitHub" },
+      { id: "curriculo", pt: "Sobre", en: "About" },
+      { id: "contato", pt: "Contato", en: "Contact" },
     ];
 
     function menuLabel(open) {
@@ -548,7 +532,7 @@
     });
 
     window.addEventListener("resize", () => {
-      if (window.innerWidth >= 900) setMenu(false);
+      if (window.innerWidth >= 1040) setMenu(false);
     });
 
     document.addEventListener("langChanged", () => {
@@ -568,14 +552,14 @@
       if (progress) progress.style.transform = `scaleX(${ratio})`;
       if (hudFill) hudFill.style.transform = `scaleY(${Math.max(0.08, ratio)})`;
 
-      if (hudLabel && sections.length) {
+      if (sections.length) {
         const lang = localStorage.getItem("lang") || "pt";
         const mark = scrolled + window.innerHeight * 0.35;
         let current = sections[0];
         sections.forEach((section) => {
           if (section.el.offsetTop <= mark) current = section;
         });
-        hudLabel.textContent = lang === "en" ? current.en : current.pt;
+        if (hudLabel) hudLabel.textContent = lang === "en" ? current.en : current.pt;
 
         navLinks.forEach((link) => {
           const href = link.getAttribute("href") || "";
@@ -589,5 +573,84 @@
     document.addEventListener("langChanged", onScroll);
   }
 
+  function initFilters() {
+    const buttons = [...document.querySelectorAll("[data-filter]")];
+    if (!buttons.length) return;
+    const cards = [...document.querySelectorAll("#projetos .project-card[data-category]")];
+    const webHead = document.getElementById("projects-web-head");
+    const dataHead = document.getElementById("projects-data-head");
+
+    function apply(name) {
+      buttons.forEach((btn) => {
+        const on = btn.dataset.filter === name;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", String(on));
+      });
+      cards.forEach((card) => {
+        card.hidden = !(name === "all" || card.dataset.category === name);
+      });
+      if (webHead) webHead.hidden = name === "data";
+      if (dataHead) dataHead.hidden = name === "web" || name === "systems";
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => apply(btn.dataset.filter));
+    });
+  }
+
+  function initTheme() {
+    const btn = document.getElementById("themeToggle");
+    const label = document.getElementById("themeLabel");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (!btn) return;
+
+    function applyLabel() {
+      const theme = document.documentElement.getAttribute("data-theme") || "dark";
+      const lang = localStorage.getItem("lang") || "pt";
+      const text = theme === "dark"
+        ? (lang === "en" ? "Use light theme" : "Usar tema claro")
+        : (lang === "en" ? "Use dark theme" : "Usar tema escuro");
+      if (label) label.textContent = text;
+      btn.setAttribute("aria-label", text);
+      btn.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+      if (meta) meta.setAttribute("content", theme === "light" ? "#eef1f4" : "#14171f");
+    }
+
+    btn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (err) { /* modo privado */ }
+      applyLabel();
+    });
+
+    applyLabel();
+    document.addEventListener("langChanged", applyLabel);
+  }
+
+  function initGallery() {
+    const dialog = document.getElementById("gallery");
+    const img = document.getElementById("gallery-img");
+    if (!dialog || !img || typeof dialog.showModal !== "function") return;
+
+    document.querySelectorAll(".featured-shot").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const source = link.querySelector("img");
+        if (!source) return;
+        event.preventDefault();
+        img.src = source.currentSrc || source.src;
+        img.alt = source.alt || "";
+        img.hidden = false;
+        dialog.showModal();
+      });
+    });
+
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
+
+  initFilters();
+  initTheme();
+  initGallery();
   initChrome();
 })();
